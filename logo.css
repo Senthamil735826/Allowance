@@ -1,0 +1,4 @@
+nav b{display:flex;align-items:center;gap:10px}
+nav b:before{content:"";width:32px;height:32px;border-radius:9px;background:url(logo.png) center/cover;flex:none}
+.login .enter:before{content:"";width:64px;height:64px;border-radius:18px;background:url(logo.png) center/cover}
+@media(max-width:900px){nav b{display:none}}
